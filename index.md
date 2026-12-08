@@ -10,12 +10,17 @@ seo_description: "Alessio Devoto is a researcher at NVIDIA and co-author of NVID
 
 ---
 
-<p style="text-align:center; margin-bottom:1.2em;">
-  <a href="/blog/" style="display:inline-block; padding:6px 14px; margin:4px; border:1px solid #ccc; border-radius:20px; text-decoration:none; font-size:0.85em;">📝 Blog</a>
-  <a href="https://scholar.google.com/citations?user=er31rp0AAAAJ&hl=en" style="display:inline-block; padding:6px 14px; margin:4px; border:1px solid #ccc; border-radius:20px; text-decoration:none; font-size:0.85em;">🎓 Scholar</a>
-  <a href="/assets/docs/CV_Ale.pdf" style="display:inline-block; padding:6px 14px; margin:4px; border:1px solid #ccc; border-radius:20px; text-decoration:none; font-size:0.85em;">📄 CV</a>
-  <a href="https://x.com/devoto_alessio" style="display:inline-block; padding:6px 14px; margin:4px; border:1px solid #ccc; border-radius:20px; text-decoration:none; font-size:0.85em;">🐦 X</a>
-</p>
+<style>
+  .mobile-links { display: none; text-align: center; margin-bottom: 1.2em; }
+  .mobile-links a { display: inline-block; padding: 6px 14px; margin: 4px; border: 1px solid #ccc; border-radius: 20px; text-decoration: none; font-size: 0.85em; }
+  @media (max-width: 1024px) { .mobile-links { display: block; } }
+</style>
+<div class="mobile-links">
+  <a href="/blog/">📝 Blog</a>
+  <a href="https://scholar.google.com/citations?user=er31rp0AAAAJ&hl=en">🎓 Scholar</a>
+  <a href="/assets/docs/CV_Ale.pdf">📄 CV</a>
+  <a href="https://x.com/devoto_alessio">🐦 X</a>
+</div>
 
 ## Hi 👋
 
