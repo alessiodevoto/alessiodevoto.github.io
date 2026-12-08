@@ -10,10 +10,12 @@ seo_description: "Alessio Devoto is a researcher at NVIDIA and co-author of NVID
 
 ---
 
-📝 [Blog](/blog/) · 🎓 [Google Scholar](https://scholar.google.com/citations?user=er31rp0AAAAJ&hl=en) · 📄 [CV](/assets/docs/CV_Ale.pdf) · 🐦 [X](https://x.com/devoto_alessio)
-{: .text-center}
-
----
+<p style="text-align:center; margin-bottom:1.2em;">
+  <a href="/blog/" style="display:inline-block; padding:6px 14px; margin:4px; border:1px solid #ccc; border-radius:20px; text-decoration:none; font-size:0.85em;">📝 Blog</a>
+  <a href="https://scholar.google.com/citations?user=er31rp0AAAAJ&hl=en" style="display:inline-block; padding:6px 14px; margin:4px; border:1px solid #ccc; border-radius:20px; text-decoration:none; font-size:0.85em;">🎓 Scholar</a>
+  <a href="/assets/docs/CV_Ale.pdf" style="display:inline-block; padding:6px 14px; margin:4px; border:1px solid #ccc; border-radius:20px; text-decoration:none; font-size:0.85em;">📄 CV</a>
+  <a href="https://x.com/devoto_alessio" style="display:inline-block; padding:6px 14px; margin:4px; border:1px solid #ccc; border-radius:20px; text-decoration:none; font-size:0.85em;">🐦 X</a>
+</p>
 
 ## Hi 👋
 
