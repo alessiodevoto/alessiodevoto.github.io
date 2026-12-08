@@ -10,6 +10,11 @@ seo_description: "Alessio Devoto is a researcher at NVIDIA and co-author of NVID
 
 ---
 
+📝 [Blog](/blog/) · 🎓 [Google Scholar](https://scholar.google.com/citations?user=er31rp0AAAAJ&hl=en) · 📄 [CV](/assets/docs/CV_Ale.pdf) · 🐦 [X](https://x.com/devoto_alessio)
+{: .text-center}
+
+---
+
 ## Hi 👋
 
 👨‍🔬 **I build AI agents at NVIDIA**, with the **Applied Agents Research** and **Kaggle Grandmasters** teams.
@@ -20,7 +25,7 @@ seo_description: "Alessio Devoto is a researcher at NVIDIA and co-author of NVID
 
 🔬 My research background spans both Computer Vision and Natural Language Processing. My current research interests include **AI agents** [[9](https://arxiv.org/abs/2607.20709), [NOOA](https://github.com/NVIDIA-NeMo/labs-OO-Agents)], **alignment & interpretability** [[3](https://arxiv.org/abs/2410.15999), [4](https://arxiv.org/abs/2501.03432)], **diffusion language models** [[6](https://arxiv.org/abs/2510.15731), [7](https://arxiv.org/abs/2607.01774)], **efficient LLM inference** [[1](https://arxiv.org/abs/2406.11430),[2](https://arxiv.org/abs/2408.08670), [kvpress](https://github.com/NVIDIA/kvpress)], and **adaptive computation** [[2](https://arxiv.org/abs/2408.08670), [5](https://arxiv.org/abs/2312.10193), [8](https://arxiv.org/abs/2509.00454)].
 
-🛠️ Beyond research, I love open source. I'm a contributor to **[NVIDIA Object-Oriented Agents (NOOA)](https://github.com/NVIDIA-NeMo/labs-OO-Agents)**, a Pythonic framework for building AI agents, and **[kvpress](https://github.com/NVIDIA/kvpress)**, a library for LLM KV cache compression.
+🛠️ Beyond research, I love open source software. I'm a contributor to **[NVIDIA Object-Oriented Agents (NOOA)](https://github.com/NVIDIA-NeMo/labs-OO-Agents)**, a Pythonic framework for building AI agents, **[kvpress](https://github.com/NVIDIA/kvpress)**, a library for LLM KV cache compression, and **[nvidia-kaggle](https://github.com/NVIDIA/nvidia-kaggle)**, an agent plugin for end-to-end Kaggle competition workflows.
 
 ## Blog
 📝 I maintain a small blog where I share code tutorials and insights on various deep learning topics, feel free to [take a look](https://alessiodevoto.github.io/blog/)!

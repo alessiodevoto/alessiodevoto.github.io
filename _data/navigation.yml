@@ -1,6 +1,8 @@
 # main links
 main:
-  - title: "Curriculum Vitae"
-    url: /assets/docs/CV_Ale.pdf
   - title: "Entropy (Blog & Notes)"
     url:  /blog
+  - title: "Google Scholar"
+    url: https://scholar.google.com/citations?user=er31rp0AAAAJ&hl=en
+  - title: "Curriculum Vitae"
+    url: /assets/docs/CV_Ale.pdf
